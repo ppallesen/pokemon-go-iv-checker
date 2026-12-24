@@ -1,6 +1,6 @@
 # Third-party notices
 
-The page contains data taken from PvPoke (https://github.com/pvpoke/pvpoke): the CP multiplier table, base stats, recommended movesets and Great and Ultra League rankings. The fitted stat weights come from battles simulated with PvPoke's battle engine. PvPoke is released under the MIT licence:
+The page contains data taken from PvPoke (https://github.com/pvpoke/pvpoke): the CP multiplier table, base stats, recommended movesets and Great and Ultra League rankings. The fitted stat weights come from battles simulated with PvPoke's battle engine. The page also contains PvPoke's battle engine code (its damage, battle, Pokémon, game master and ranker scripts) and its game master data, which run the battle tests in your browser. PvPoke is released under the MIT licence:
 
 ```
 MIT License
