@@ -11,7 +11,8 @@ The whole app is one HTML file (`index.html`) with no outside requests. Download
 - Every legal IV spread for any Pokémon, ranked with fitted, standard (attack × defence × HP) or custom weights.
 - Leagues: Great (CP 1500) and Ultra (CP 2500) have fitted weights. Little and Master League use the standard list.
 - For the selected spread: its rank, % of #1, rating points behind #1, rank on the standard list, and what it loses to stat balance, unused CP and HP rounding.
-- **Battle test** (Great and Ultra League): your spread and another one (by default #1) play exactly the same 9,600 battles in PvPoke's battle engine, in your browser: each of PvPoke's top 100 in all 48 situations, twice, with the opponent's IVs drawn from its top 100. It shows the difference in battle rating per battle with its 95% range, per shield scenario, and what the fitted weights predict. It takes about a second.
+- **Battle test** (Great and Ultra League): your spread and another one (by default #1) play exactly the same 9,600 battles in PvPoke's battle engine, in your browser: each of PvPoke's top 100 in all 48 situations, twice, with the opponent's IVs drawn from its top 100. It shows the difference in battle rating per battle with its 95% range, per shield scenario, and what the fitted weights predict. It takes about a second. Every spread you test is added to the list you can compare with (until you reload the page).
+- **Cards** can be folded with the arrow in their corner; the browser remembers which ones are folded.
 - **Save**: keeps a Pokémon and its IVs in your browser (local storage), and nothing else. Saved spreads are ranked with whatever league, weights and levels are selected. Saves stay in that browser only.
 
 ## How the weights were made
